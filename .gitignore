@@ -1,0 +1,7 @@
+# Temporäre Modelle, Renderings und Slicer-Ausgaben
+/build/
+
+# Editor- und Betriebssystemdateien
+*~
+*.swp
+.DS_Store
