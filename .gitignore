@@ -8,3 +8,4 @@
 
 # Lokale direnv-Umgebungen
 .direnv/
+.envrc
